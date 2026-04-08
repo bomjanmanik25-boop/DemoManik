@@ -1,6 +1,5 @@
-<<<<<<< HEAD
+
 My name is Manik.
 lama
-=======
+
 My name is Manik. heroooooo
->>>>>>> 7a7067e22fff66f53a9fdc4a3101eb9e0bc23348
